@@ -14,15 +14,15 @@
     "publisher": "文化庁",
     "url": "https://kunishitei.bunka.go.jp/",
     "terms_url": "https://kunishitei.bunka.go.jp/top/policy",
-    "accessed_date": "2026-11-23",
-    "attribution": "出典：「国指定文化財等データベース」（文化庁）\n（https://kunishitei.bunka.go.jp/）（2026年11月23日に利用）\n上記を加工して作成"
+    "accessed_date": "2026-12-07",
+    "attribution": "出典：「国指定文化財等データベース」（文化庁）\n（https://kunishitei.bunka.go.jp/）（2026年12月7日に利用）\n上記を加工して作成"
   },
   "generator": {
     "name": "heritage-crawler",
     "version": "0.1.0"
   },
   "counts": {
-    "records": 102,
+    "records": 103,
     "files": 1,
     "with_coordinates": 0
   },
@@ -57,27 +57,27 @@
     "has_photo": "写真の有無"
   },
   "fields": {
-    "ledger_id": 102,
-    "managed_id": 102,
-    "category_code": 102,
-    "category_name": 102,
-    "url": 102,
-    "name": 102,
-    "name_kana": 101,
-    "types": 102,
-    "designation_kind": 102,
-    "certification_class": 102,
-    "designated_date": 102,
+    "ledger_id": 103,
+    "managed_id": 103,
+    "category_code": 103,
+    "category_name": 103,
+    "url": 103,
+    "name": 103,
+    "name_kana": 102,
+    "types": 103,
+    "designation_kind": 103,
+    "certification_class": 103,
+    "designated_date": 103,
     "criteria": 8,
     "description": 95,
     "detailed_description": 5,
-    "holders": 81,
-    "has_attachment": 102,
-    "has_photo": 102
+    "holders": 82,
+    "has_attachment": 103,
+    "has_photo": 103
   },
   "facets": {
     "types": {
-      "芸能": 53,
+      "芸能": 54,
       "工芸技術": 49,
       "音楽": 27,
       "染織": 18,
@@ -90,8 +90,8 @@
       "文楽": 4,
       "組踊": 4,
       "演芸": 3,
+      "舞踊": 3,
       "木竹工": 2,
-      "舞踊": 2,
       "人形": 1,
       "雅楽": 1
     },
@@ -103,7 +103,7 @@
       "（三）芸術上価値が高く、又は芸能史上重要な地位を占め、かつ、地方的又は流派的特色が顕著なもの": 2
     },
     "designation_kind": {
-      "認定": 102
+      "認定": 103
     }
   },
   "files": [
@@ -111,7 +111,7 @@
       "path": "data/99_unspecified.jsonl",
       "area_code": "99",
       "area_name": "地域を定めない",
-      "records": 102
+      "records": 103
     }
   ]
 }
